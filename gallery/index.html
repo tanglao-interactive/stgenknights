@@ -11,6 +11,11 @@ footerBackLabel: Back to photo gallery
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+{% assign albumsByDate = galleryAlbums | sort: "isoDate" | reverse %}
+{% assign leadAlbum = albumsByDate | first %}
+{% assign leadPhoto = leadAlbum.photos | where: "src", leadAlbum.cover | first %}
+{% assign seoImage = leadAlbum.cover %}
+{% assign seoImageAlt = leadPhoto.alt | default: leadAlbum.title %}
 {% include "seo-head.html" %}
     <link href="/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
     <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600,700,900" rel="stylesheet" type="text/css">
@@ -32,7 +37,6 @@ footerBackLabel: Back to photo gallery
 
     <main id="main" class="gallery-main" tabindex="-1">
         <div class="container">
-            {% assign albumsByDate = galleryAlbums | sort: "isoDate" | reverse %}
             {% for album in albumsByDate %}
                 <section class="gallery-album" aria-labelledby="album-{{ forloop.index }}-title">
                     <div class="gallery-intro">

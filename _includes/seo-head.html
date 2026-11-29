@@ -1,6 +1,9 @@
 {% assign canonicalUrl = site.url | append: page.url %}
 {% assign socialImage = seoImage | default: site.defaultImage %}
-{% assign socialImageUrl = site.url | append: socialImage %}
+{% assign socialImageUrl = socialImage %}
+{% assign imagePrefix = socialImage | slice: 0, 1 %}
+{% if imagePrefix == "/" %}{% assign socialImageUrl = site.url | append: socialImage %}{% endif %}
+{% assign socialAlt = seoImageAlt | default: site.defaultImageAlt %}
     <meta name="description" content="{{ description }}">
     <meta name="author" content="{{ site.organization }}">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -11,15 +14,15 @@
     <meta property="og:title" content="{{ title }}">
     <meta property="og:description" content="{{ description }}">
     <meta property="og:url" content="{{ canonicalUrl }}">
-    <meta property="og:image" content="{{ socialImageUrl }}">
-    <meta property="og:image:alt" content="{{ seoImageAlt | default: site.defaultImageAlt }}">
+    <meta property="og:image" content="{{ socialImageUrl | escape }}">
+    <meta property="og:image:alt" content="{{ socialAlt | escape }}">
     <meta property="og:locale" content="en_US">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="{{ title }}">
     <meta name="twitter:description" content="{{ description }}">
-    <meta name="twitter:image" content="{{ socialImageUrl }}">
-    <meta name="twitter:image:alt" content="{{ seoImageAlt | default: site.defaultImageAlt }}">
+    <meta name="twitter:image" content="{{ socialImageUrl | escape }}">
+    <meta name="twitter:image:alt" content="{{ socialAlt | escape }}">
 
     <title>{{ title }}</title>
     <script type="application/ld+json">

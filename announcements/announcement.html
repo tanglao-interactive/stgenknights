@@ -7,7 +7,7 @@ permalink: "/announcements/{{ announcement.slug }}/index.html"
 eleventyComputed:
   title: "{{ announcement.title }} | Council 14772"
   description: "{{ announcement.excerpt }}"
-  seoImage: "{{ announcement.image }}"
+  seoImage: "{{ announcement.socialImage | default: announcement.image }}"
   seoImageAlt: "{{ announcement.imageAlt }}"
 activePage: announcements
 seoType: article

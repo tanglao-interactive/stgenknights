@@ -7,8 +7,6 @@ permalink: "/gallery/{{ album.slug }}/index.html"
 eleventyComputed:
   title: "{{ album.title }} | Photo Gallery | Council 14772"
   description: "{{ album.description }}"
-  seoImage: "{{ album.cover }}"
-  seoImageAlt: "{{ album.title }}"
 activePage: gallery
 footerBackHref: "/gallery/"
 footerBackLabel: Back to photo gallery
@@ -19,6 +17,10 @@ footerBackLabel: Back to photo gallery
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+{% assign leadPhoto = album.photos | where: "src", album.cover | first %}
+{% unless leadPhoto %}{% assign leadPhoto = album.photos | first %}{% endunless %}
+{% assign seoImage = leadPhoto.src %}
+{% assign seoImageAlt = leadPhoto.alt | default: album.title %}
 {% include "seo-head.html" %}
     <link href="/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
     <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600,700,900" rel="stylesheet" type="text/css">

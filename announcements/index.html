@@ -11,6 +11,9 @@ footerBackLabel: Back to announcements
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+{% assign leadAnnouncement = announcements | first %}
+{% assign seoImage = leadAnnouncement.socialImage | default: leadAnnouncement.image %}
+{% assign seoImageAlt = leadAnnouncement.imageAlt %}
 {% include "seo-head.html" %}
     <link href="/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
     <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600,700,900" rel="stylesheet" type="text/css">
