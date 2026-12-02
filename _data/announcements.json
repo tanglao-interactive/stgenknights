@@ -1,5 +1,65 @@
 [
   {
+    "slug": "december-birthday-celebrants-2026",
+    "date": "2026-12-01",
+    "dateDisplay": "December 2026",
+    "title": "Happy Birthday to Our December Celebrants",
+    "excerpt": "Birthday blessings to our December celebrants from St. Genevieve Council 14772!",
+    "description": "St. Genevieve Council 14772 sends warm birthday wishes to our December celebrants. May God bless you with good health, joy, and a year filled with faith, love, and fellowship.",
+    "image": "/img/announcements/december-birthday-celebrants-2026.svg",
+    "imageAlt": "December 2026 birthday greeting listing nine celebrants and their birthday dates",
+    "imageCaption": "December 2026 birthday celebrants — St. Genevieve Council 14772",
+    "imageFit": "contain",
+    "celebrantsHeading": "December Celebrants",
+    "celebrants": [
+      {
+        "name": "Eric Carino",
+        "birthday": "December 2",
+        "dateISO": "2026-12-02"
+      },
+      {
+        "name": "Dominic Magtahas",
+        "birthday": "December 2",
+        "dateISO": "2026-12-02"
+      },
+      {
+        "name": "Nelson Ines",
+        "birthday": "December 2",
+        "dateISO": "2026-12-02"
+      },
+      {
+        "name": "Euly Andal",
+        "birthday": "December 10",
+        "dateISO": "2026-12-10"
+      },
+      {
+        "name": "Ric Nepomuceno",
+        "birthday": "December 10",
+        "dateISO": "2026-12-10"
+      },
+      {
+        "name": "Max Dominguez",
+        "birthday": "December 12",
+        "dateISO": "2026-12-12"
+      },
+      {
+        "name": "Fr. Lawrence Santos",
+        "birthday": "December 23",
+        "dateISO": "2026-12-23"
+      },
+      {
+        "name": "Cesar Guillermo",
+        "birthday": "December 27",
+        "dateISO": "2026-12-27"
+      },
+      {
+        "name": "Kennan Atienza",
+        "birthday": "December 29",
+        "dateISO": "2026-12-29"
+      }
+    ]
+  },
+  {
     "slug": "cardinal-mcintyre-christmas-party-december-2026",
     "calendar": [
       {
@@ -265,17 +325,17 @@
   },
   {
     "slug": "coats-for-kids-december-2026",
-    "calendar": [{"start": "2026-12-08T09:00:00-08:00", "end": "2026-12-08T11:00:00-08:00"}],
-    "date": "2026-12-08",
-    "dateDisplay": "December 8, 2026",
+    "calendar": [{"start": "2026-12-16T09:00:00-08:00", "end": "2026-12-16T11:00:00-08:00"}],
+    "date": "2026-12-16",
+    "dateDisplay": "December 16, 2026",
     "title": "Coats for Kids",
-    "excerpt": "Help bring warmth and smiles to local children through the Coats for Kids program on Tuesday, December 8, from 9:00 to 11:00 a.m.",
+    "excerpt": "Help bring warmth and smiles to local children through the Coats for Kids program on Wednesday, December 16, from 9:00 to 11:00 a.m.",
     "description": "Knights of Columbus St. Genevieve Council 14772 presents Coats for Kids, a Faith in Action community program serving children at Sepulveda and Osborne Schools. Give a smile to a child this year and help keep them warm during the holidays.",
-    "image": "/img/announcements/coats-for-kids-december-2026.jpg",
-    "imageAlt": "Flyer for the Coats for Kids program on December 8, 2026, from 9:00 to 11:00 a.m. at Sepulveda and Osborne Schools",
+    "image": "/img/announcements/coats-for-kids-december-2026-updated.png",
+    "imageAlt": "Flyer for the Coats for Kids program on December 16, 2026, from 9:00 to 11:00 a.m. at Sepulveda and Osborne Schools",
     "imageCaption": "Coats for Kids event flyer",
     "schedule": [
-      "Tuesday, December 8, 2026",
+      "Wednesday, December 16, 2026",
       "9:00 a.m. to 11:00 a.m."
     ],
     "location": "Sepulveda and Osborne Schools",
@@ -283,17 +343,17 @@
   },
   {
     "slug": "spread-the-light-of-christ-december-2026",
-    "calendar": [{"start": "2026-12-01", "end": "2026-12-19"}],
-    "date": "2026-12-01",
-    "dateDisplay": "December 1–18, 2026",
+    "calendar": [{"start": "2026-12-11T08:00:00-08:00"}],
+    "date": "2026-12-11",
+    "dateDisplay": "December 11, 2026",
     "title": "Keep Christ in Christmas Poster contest",
-    "excerpt": "Families are invited to celebrate the birth of the Light of the World during the Spread the Light of Christ celebration, December 1–18 in Ms. Banham’s Classroom.",
+    "excerpt": "Families are invited to celebrate the birth of the Light of the World during the Spread the Light of Christ celebration, December 11 in Ms. Banham’s Classroom.",
     "description": "The Knights of Columbus invites families to join in a celebration signifying the birth of Jesus Christ, the Light of the World. Come share the spirit of the Christmas season with our faith community.",
-    "image": "/img/announcements/spread-the-light-of-christ-december-2026.png",
-    "imageAlt": "Flyer for the Keep Christ in Christmas Poster contest from December 1 through 18, 2026, in Ms. Banham’s Classroom",
+    "image": "/img/announcements/spread-the-light-of-christ-december-2026-updated.png",
+    "imageAlt": "Flyer for the Keep Christ in Christmas Poster contest on December 11, 2026, in Ms. Banham’s Classroom",
     "imageCaption": "Keep Christ in Christmas Poster contest flyer",
     "schedule": [
-      "December 1 through 18, 2026",
+      "Friday, December 11, 2026",
       "8:00 a.m.",
       "A family celebration signifying the birth of the Light of the World"
     ],
