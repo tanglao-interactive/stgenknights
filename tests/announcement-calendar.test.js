@@ -226,7 +226,7 @@ test('November Third Degree event uses 3:30 p.m. Pacific with no invented end ti
   assert.equal(new URL(outlookCalendarLinks(event, 'https://stgenknights.com')[0].url).searchParams.get('startdt'), '2026-11-15T23:30:00.000Z');
 });
 
-test('November Third Degree event has a full portrait flyer, announcement, and event listing', () => {
+test('November Third Degree event retains its flyer and announcement after leaving the events page', () => {
   const event = announcements.find(item => item.slug === 'third-degree-exemplification-november-2026');
   const pagePath = `/announcements/${event.slug}/`;
   const page = readFileSync(`_site${pagePath}index.html`, 'utf8');
@@ -236,10 +236,8 @@ test('November Third Degree event has a full portrait flyer, announcement, and e
   assert.ok(readFileSync('_site/announcements/index.html', 'utf8').includes(pagePath));
   assert.ok(readFileSync('_site/sitemap.xml', 'utf8').includes(pagePath));
   const events = readFileSync('_site/events/index.html', 'utf8');
-  assert.ok(events.includes(`id="${event.slug}"`));
-  assert.ok(events.includes(`href="${pagePath}"`));
-  assert.ok(events.includes('datetime="2026-11-15T15:30:00-08:00"'));
-  assert.ok(events.includes(event.location));
+  assert.ok(!events.includes(`id="${event.slug}"`));
+  assert.ok(!events.includes('datetime="2026-11-15T15:30:00-08:00"'));
   const png = readFileSync(`_site${event.image}`);
   assert.equal(png.toString('hex', 0, 8), '89504e470d0a1a0a');
   assert.equal(png.readUInt32BE(16), 1200);
